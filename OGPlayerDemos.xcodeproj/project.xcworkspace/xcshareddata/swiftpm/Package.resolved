@@ -1,0 +1,33 @@
+{
+  "originHash" : "9f9ad8dc18a811aa4f848117b5872e37e88504a32cb632265407e6f328625585",
+  "pins" : [
+    {
+      "identity" : "ogplayer-swift",
+      "kind" : "remoteSourceControl",
+      "location" : "https://github.com/ogplayer-sdk/ogplayer-swift",
+      "state" : {
+        "revision" : "8268514c714babf41b70e403079b7967b49af060",
+        "version" : "1.7.0"
+      }
+    },
+    {
+      "identity" : "swift-package-manager-google-interactive-media-ads-ios",
+      "kind" : "remoteSourceControl",
+      "location" : "https://github.com/googleads/swift-package-manager-google-interactive-media-ads-ios.git",
+      "state" : {
+        "revision" : "b9518343f5aed48ed0751680ce04910afdcf5c8f",
+        "version" : "3.34.1"
+      }
+    },
+    {
+      "identity" : "swift-package-manager-google-interactive-media-ads-tvos",
+      "kind" : "remoteSourceControl",
+      "location" : "https://github.com/googleads/swift-package-manager-google-interactive-media-ads-tvos.git",
+      "state" : {
+        "revision" : "8d029b6efbb2ec8681575b5f544f605daf1d98b2",
+        "version" : "4.18.1"
+      }
+    }
+  ],
+  "version" : 3
+}
